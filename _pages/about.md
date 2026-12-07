@@ -12,7 +12,7 @@ profile:
     <p>ICTP-AP</p>
     <p>Beijing, China</p>
 
-selected_papers: false
+selected_papers: true
 social: true
 
 announcements:
