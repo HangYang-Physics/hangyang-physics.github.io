@@ -3,7 +3,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Research Student at ICTP-AP | Theoretical Astrophysics
+subtitle: "Research Student at ICTP-AP | Theoretical Astrophysics"
 
 profile:
   align: right
