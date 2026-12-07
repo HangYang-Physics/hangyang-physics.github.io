@@ -7,7 +7,7 @@ subtitle: Research Student at ICTP-AP | Theoretical Astrophysics
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: hangyang.jpg
   image_circular: false
   more_info: >
     <p>ICTP-AP</p>
