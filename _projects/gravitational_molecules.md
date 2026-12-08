@@ -2,7 +2,7 @@
 layout: page
 title: Gravitational Molecules
 description: Ultralight boson clouds in binary black hole systems.
-img: assets/img/publication_preview/Binarysystem.png
+img: assets/img/publication_preview/Molecule.jpg
 importance: 1
 category: research
 ---
